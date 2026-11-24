@@ -107,10 +107,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-22T14:05:30Z",
-            "open_issues": 158,
+            "open_issues": 163,
             "owner": "alibaba",
             "repo": "hooks",
-            "stars": 14987,
+            "stars": 14988,
             "topics": [
               "ahooks",
               "hooks-library",
@@ -137,7 +137,7 @@
             "open_issues": 32,
             "owner": "react-hookz",
             "repo": "web",
-            "stars": 2212,
+            "stars": 2213,
             "topics": [
               "browser",
               "hacktoberfest",
@@ -298,11 +298,11 @@
             "id": 207645083,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-23T15:25:44Z",
+            "last_commit": "2026-11-24T11:06:04Z",
             "open_issues": 124,
             "owner": "TanStack",
             "repo": "query",
-            "stars": 50618,
+            "stars": 50626,
             "topics": [
               "async",
               "cache",
@@ -340,7 +340,7 @@
             "open_issues": 6,
             "owner": "react-hook-form",
             "repo": "react-hook-form",
-            "stars": 44927,
+            "stars": 44925,
             "topics": [
               "dx",
               "form-builder",
@@ -389,10 +389,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-10-16T17:57:58Z",
-            "open_issues": 264,
+            "open_issues": 267,
             "owner": "vercel",
             "repo": "swr",
-            "stars": 32495,
+            "stars": 32493,
             "topics": [
               "cache",
               "data",
@@ -450,7 +450,7 @@
             "open_issues": 5,
             "owner": "thebuilder",
             "repo": "react-intersection-observer",
-            "stars": 5542,
+            "stars": 5541,
             "topics": [
               "hook",
               "hooks",
@@ -559,7 +559,7 @@
             "id": 127461319,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-21T12:39:19Z",
+            "last_commit": "2026-11-24T14:02:32Z",
             "open_issues": 6,
             "owner": "diegohaz",
             "repo": "constate",
@@ -631,7 +631,7 @@
             "open_issues": 17,
             "owner": "JohannesKlauss",
             "repo": "react-hotkeys-hook",
-            "stars": 3504,
+            "stars": 3503,
             "topics": [
               "hook",
               "hooks",
@@ -661,7 +661,7 @@
             "open_issues": 17,
             "owner": "xnimorz",
             "repo": "use-debounce",
-            "stars": 3380,
+            "stars": 3379,
             "topics": [
               "debounce",
               "react",
@@ -5747,7 +5747,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-23T15:25:45.517Z",
+    "last_updated": "2026-11-24T15:19:58.147Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome React Hooks",
@@ -5759,7 +5759,7 @@
       "open_issues": 13,
       "owner": "rehooks",
       "repo": "awesome-react-hooks",
-      "stars": 10284,
+      "stars": 10285,
       "topics": [
         "awesome",
         "awesome-list",
