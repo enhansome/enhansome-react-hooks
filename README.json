@@ -110,7 +110,7 @@
             "open_issues": 168,
             "owner": "alibaba",
             "repo": "hooks",
-            "stars": 14988,
+            "stars": 14989,
             "topics": [
               "ahooks",
               "hooks-library",
@@ -298,11 +298,11 @@
             "id": 207645083,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-25T10:32:27Z",
-            "open_issues": 130,
+            "last_commit": "2026-11-26T14:12:15Z",
+            "open_issues": 134,
             "owner": "TanStack",
             "repo": "query",
-            "stars": 50637,
+            "stars": 50654,
             "topics": [
               "async",
               "cache",
@@ -336,11 +336,11 @@
             "id": 174038031,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-25T11:15:52Z",
+            "last_commit": "2026-11-26T10:23:40Z",
             "open_issues": 7,
             "owner": "react-hook-form",
             "repo": "react-hook-form",
-            "stars": 44927,
+            "stars": 44928,
             "topics": [
               "dx",
               "form-builder",
@@ -392,7 +392,7 @@
             "open_issues": 268,
             "owner": "vercel",
             "repo": "swr",
-            "stars": 32492,
+            "stars": 32493,
             "topics": [
               "cache",
               "data",
@@ -450,7 +450,7 @@
             "open_issues": 5,
             "owner": "thebuilder",
             "repo": "react-intersection-observer",
-            "stars": 5541,
+            "stars": 5540,
             "topics": [
               "hook",
               "hooks",
@@ -515,7 +515,7 @@
             "open_issues": 12,
             "owner": "immerjs",
             "repo": "use-immer",
-            "stars": 4555,
+            "stars": 4556,
             "topics": []
           },
           "first_seen": "2026-08-28T16:57:12.781Z"
@@ -559,7 +559,7 @@
             "id": 127461319,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-24T14:02:32Z",
+            "last_commit": "2026-11-25T19:56:09Z",
             "open_issues": 6,
             "owner": "diegohaz",
             "repo": "constate",
@@ -631,7 +631,7 @@
             "open_issues": 17,
             "owner": "JohannesKlauss",
             "repo": "react-hotkeys-hook",
-            "stars": 3503,
+            "stars": 3504,
             "topics": [
               "hook",
               "hooks",
@@ -848,7 +848,7 @@
             "open_issues": 21,
             "owner": "LeetCode-OpenSource",
             "repo": "rxjs-hooks",
-            "stars": 2174,
+            "stars": 2173,
             "topics": [
               "observable",
               "react",
@@ -926,7 +926,7 @@
             "id": 154839298,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-25T09:47:16Z",
+            "last_commit": "2026-11-26T07:40:42Z",
             "open_issues": 4,
             "owner": "kitze",
             "repo": "react-hanger",
@@ -1662,7 +1662,7 @@
             "id": 155645096,
             "language": "TypeScript",
             "license": null,
-            "last_commit": "2026-11-24T21:52:51Z",
+            "last_commit": "2026-11-25T19:01:51Z",
             "open_issues": 19,
             "owner": "sandiiarov",
             "repo": "use-events",
@@ -3874,7 +3874,7 @@
             "id": 156754728,
             "language": "TypeScript",
             "license": null,
-            "last_commit": "2026-11-24T20:43:29Z",
+            "last_commit": "2026-11-25T16:02:36Z",
             "open_issues": 34,
             "owner": "sandiiarov",
             "repo": "use-simple-undo",
@@ -5747,7 +5747,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-25T15:01:22.100Z",
+    "last_updated": "2026-11-26T14:31:23.039Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome React Hooks",
