@@ -8,7 +8,7 @@
 
 ## Discussions
 
-* [React Hooks RFC](https://github.com/reactjs/rfcs/pull/68) ⭐ 5,817 | 🐛 53 | 📅 2024-06-11
+* [React Hooks RFC](https://github.com/reactjs/rfcs/pull/68) ⭐ 5,816 | 🐛 53 | 📅 2024-06-11
 
 ## Tutorials
 
@@ -54,7 +54,7 @@
 
 ## Catalogs
 
-* [ahooks](https://github.com/alibaba/hooks) ⭐ 14,989 | 🐛 168 | 🌐 TypeScript | 📅 2026-11-22 A collection of React Hooks specifically aiming at enterprise applications.
+* [ahooks](https://github.com/alibaba/hooks) ⭐ 14,988 | 🐛 175 | 🌐 TypeScript | 📅 2026-11-22 A collection of React Hooks specifically aiming at enterprise applications.
 * [@react-hookz/web](https://github.com/react-hookz/web) ⭐ 2,213 | 🐛 32 | 🌐 TypeScript | 📅 2026-11-23 - A library of general-purpose React hooks built with care and SSR compatibility in mind.
 * [react-recipes](https://github.com/craig1123/react-recipes) ⭐ 1,043 | 🐛 13 | 🌐 JavaScript | 📅 2025-05-23 👩‍🍳 Collection of essential hook recipes 🥘
 * [Sunflower(🌻)](https://github.com/ant-design/sunflower) ⭐ 489 | 🐛 30 | 🌐 TypeScript | 📅 2023-02-04 Collection of React Hooks returning components of antd.
@@ -69,16 +69,16 @@
 
 ## Packages
 
-* [`react-query`](https://github.com/tannerlinsley/react-query) ⭐ 50,654 | 🐛 134 | 🌐 TypeScript | 📅 2026-11-26 Hooks for fetching, caching and updating asynchronous data in React.
-* [`react-hook-form`](https://github.com/bluebill1049/react-hook-form) ⭐ 44,928 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-26 Form validation without the hassle.
+* [`react-query`](https://github.com/tannerlinsley/react-query) ⭐ 50,674 | 🐛 139 | 🌐 TypeScript | 📅 2026-11-27 Hooks for fetching, caching and updating asynchronous data in React.
+* [`react-hook-form`](https://github.com/bluebill1049/react-hook-form) ⭐ 44,929 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-26 Form validation without the hassle.
 * [`react-use`](https://github.com/streamich/react-use) ⭐ 43,979 | 🐛 682 | 🌐 TypeScript | 📅 2026-06-10 Collection of essential hooks.
 * [`swr`](https://github.com/zeit/swr) ⭐ 32,493 | 🐛 268 | 🌐 TypeScript | 📅 2026-10-16 React Hooks library for remote data fetching.
 * [`react-responsive`](https://github.com/contra/react-responsive) ⭐ 7,181 | 🐛 5 | 🌐 TypeScript | 📅 2025-03-01 React media query module.
-* [`useInView`](https://github.com/thebuilder/react-intersection-observer) ⭐ 5,540 | 🐛 5 | 🌐 TypeScript | 📅 2026-10-24 React implementation of the Intersection Observer API to tell you when an element enters or leaves the viewport.
+* [`useInView`](https://github.com/thebuilder/react-intersection-observer) ⭐ 5,539 | 🐛 5 | 🌐 TypeScript | 📅 2026-10-24 React implementation of the Intersection Observer API to tell you when an element enters or leaves the viewport.
 * [`easy-peasy`](https://github.com/ctrlplusb/easy-peasy) ⭐ 5,040 | 🐛 27 | 🌐 JavaScript | 📅 2026-06-30 Easy peasy global state for React.
-* [`use-immer`](https://github.com/mweststrate/use-immer) ⭐ 4,556 | 🐛 12 | 🌐 TypeScript | 📅 2024-12-17 A hook to use [immer](https://github.com/mweststrate/immer) ⭐ 29,003 | 🐛 63 | 🌐 JavaScript | 📅 2026-11-10 to manipulate state.
+* [`use-immer`](https://github.com/mweststrate/use-immer) ⭐ 4,556 | 🐛 12 | 🌐 TypeScript | 📅 2024-12-17 A hook to use [immer](https://github.com/mweststrate/immer) ⭐ 29,003 | 🐛 49 | 🌐 JavaScript | 📅 2026-11-26 to manipulate state.
 * [`the-platform`](https://github.com/palmerhq/the-platform) ⭐ 4,366 | 🐛 40 | 🌐 TypeScript | 📅 2022-12-09 Browser API's turned into React Hooks and Suspense-friendly React elements for common situations.
-* [`constate`](https://github.com/diegohaz/constate) ⭐ 4,004 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-25 Transform your local state into global state using `useContextState` and `useContextReducer`.
+* [`constate`](https://github.com/diegohaz/constate) ⭐ 4,004 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-27 Transform your local state into global state using `useContextState` and `useContextReducer`.
 * [`react-firebase-hooks`](https://github.com/csfrequency/react-firebase-hooks) ⭐ 3,623 | 🐛 43 | 🌐 TypeScript | 📅 2024-04-22 A collection of hooks for use with [Firebase](https://firebase.google.com).
 * [`react-hotkey-hook`](https://github.com/JohannesKlauss/react-hotkeys-hook) ⭐ 3,504 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-23 React hook for hotkeys.
 * [`use-debounce`](https://github.com/xnimorz/use-debounce) ⭐ 3,379 | 🐛 17 | 🌐 TypeScript | 📅 2026-09-11 A debounce (and throttle) hook for React.
@@ -89,7 +89,7 @@
 * [`use-query-params`](https://github.com/pbeshai/use-query-params) ⭐ 2,235 | 🐛 45 | 🌐 TypeScript | 📅 2026-01-21 A React Hook for managing state in URL query parameters with easy serialization.
 * [`rxjs-hooks`](https://github.com/LeetCode-OpenSource/rxjs-hooks) ⭐ 2,173 | 🐛 21 | 🌐 TypeScript | 📅 2023-04-07 An easy way to use RxJS v6+ with react hooks.
 * [`mobx-react-lite`](https://github.com/mobxjs/mobx-react-lite) ⚠️ Archived Lightweight React bindings for MobX based on experimental React hooks.
-* [`react-swipeable`](https://github.com/dogfessional/react-swipeable) ⭐ 2,111 | 🐛 30 | 🌐 TypeScript | 📅 2024-12-23 React swipe event handler hook.
+* [`react-swipeable`](https://github.com/dogfessional/react-swipeable) ⭐ 2,110 | 🐛 30 | 🌐 TypeScript | 📅 2024-12-23 React swipe event handler hook.
 * [`react-hanger`](https://github.com/kitze/react-hanger) ⭐ 1,930 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-26 A small collection of utility hooks.
 * [`use-deep-compare-effect`](https://github.com/kentcdodds/use-deep-compare-effect) ⭐ 1,913 | 🐛 8 | 🌐 TypeScript | 📅 2024-08-21 🐋 It's react's useEffect hook, except using deep comparison on the inputs, not reference equality.
 * [`graphql-hooks`](https://github.com/nearform/graphql-hooks) ⭐ 1,886 | 🐛 11 | 🌐 TypeScript | 📅 2026-10-29 Minimal hooks-first GraphQL client.
@@ -131,7 +131,7 @@
 * [`use-deep-compare`](https://github.com/sandiiarov/use-deep-compare) ⭐ 260 | 🐛 2 | 🌐 TypeScript | 📅 2026-08-11 It's react's useEffect/useMemo/useCallback hooks, except using deep comparison on the inputs.
 * [`react-speech-kit`](https://github.com/MikeyParton/react-speech-kit) ⭐ 246 | 🐛 47 | 🌐 JavaScript | 📅 2023-07-01 Hooks for browser Speech Recognition and Speech Synthesis.
 * [`react-cool-form`](https://github.com/wellyshen/react-cool-form) ⚠️ Archived 📋 React hooks for forms state and validation, less code more performant.
-* [`@rehooks/component-size`](https://github.com/rehooks/component-size) ⭐ 238 | 🐛 21 | 🌐 JavaScript | 📅 2023-02-05 React hook for determining the size of a component.
+* [`@rehooks/component-size`](https://github.com/rehooks/component-size) ⭐ 238 | 🐛 20 | 🌐 JavaScript | 📅 2023-02-05 React hook for determining the size of a component.
 * [`@elgorditosalsero/react-gtm-hook`](https://github.com/elgorditosalsero/react-gtm-hook) ⭐ 223 | 🐛 10 | 🌐 TypeScript | 📅 2024-07-04 React hook for handle easily the Google Tag Manager.
 * [`react-cookie`](https://github.com/reactivestack/cookies) ⭐ 214 | 🐛 6 | 🌐 TypeScript | 📅 2026-05-09 React hooks for universal cookies.
 * [`modali`](https://github.com/upmostly/modali) ⭐ 209 | 🐛 42 | 🌐 JavaScript | 📅 2022-12-09 A delightful modal dialog component for React, built from the ground up to support React Hooks.
@@ -291,4 +291,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-26._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
