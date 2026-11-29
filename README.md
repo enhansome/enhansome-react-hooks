@@ -8,7 +8,7 @@
 
 ## Discussions
 
-* [React Hooks RFC](https://github.com/reactjs/rfcs/pull/68) ⭐ 5,816 | 🐛 53 | 📅 2024-06-11
+* [React Hooks RFC](https://github.com/reactjs/rfcs/pull/68) ⭐ 5,815 | 🐛 53 | 📅 2024-06-11
 
 ## Tutorials
 
@@ -44,7 +44,7 @@
 ## Tools
 
 * [`react-universal-hooks`](https://github.com/salvoravida/react-universal-hooks) ⭐ 187 | 🐛 2 | 🌐 JavaScript | 📅 2023-01-06 React Universal Hooks: just use\*\*\*\*\*\* everywhere, Functional or Class Components
-* [Jooks](https://github.com/antoinejaussoin/jooks) ⭐ 82 | 🐛 6 | 🌐 TypeScript | 📅 2023-03-15 Unit-test your custom hooks by mocking React's Hooks API (useState, etc.)
+* [Jooks](https://github.com/antoinejaussoin/jooks) ⭐ 81 | 🐛 6 | 🌐 TypeScript | 📅 2023-03-15 Unit-test your custom hooks by mocking React's Hooks API (useState, etc.)
 * [`hook-into-props`](https://github.com/juliettepretot/hook-into-props/tree/1e069a6c01c2a783100f2fea7709f56d8166a97e) ⭐ 47 | 🐛 20 | 🌐 JavaScript | 📅 2023-02-28 Helper to build HOCs using hooks. Useful for using hooks with class components.
 * [`eslint-plugin-react-hooks`](https://www.npmjs.com/package/eslint-plugin-react-hooks)
 * [`hooks.macro`](https://www.npmjs.com/package/hooks.macro) Babel Macros for automatic memoization invalidation
@@ -54,7 +54,7 @@
 
 ## Catalogs
 
-* [ahooks](https://github.com/alibaba/hooks) ⭐ 14,988 | 🐛 175 | 🌐 TypeScript | 📅 2026-11-22 A collection of React Hooks specifically aiming at enterprise applications.
+* [ahooks](https://github.com/alibaba/hooks) ⭐ 14,989 | 🐛 175 | 🌐 TypeScript | 📅 2026-11-22 A collection of React Hooks specifically aiming at enterprise applications.
 * [@react-hookz/web](https://github.com/react-hookz/web) ⭐ 2,213 | 🐛 32 | 🌐 TypeScript | 📅 2026-11-23 - A library of general-purpose React hooks built with care and SSR compatibility in mind.
 * [react-recipes](https://github.com/craig1123/react-recipes) ⭐ 1,043 | 🐛 13 | 🌐 JavaScript | 📅 2025-05-23 👩‍🍳 Collection of essential hook recipes 🥘
 * [Sunflower(🌻)](https://github.com/ant-design/sunflower) ⭐ 489 | 🐛 30 | 🌐 TypeScript | 📅 2023-02-04 Collection of React Hooks returning components of antd.
@@ -69,19 +69,19 @@
 
 ## Packages
 
-* [`react-query`](https://github.com/tannerlinsley/react-query) ⭐ 50,689 | 🐛 140 | 🌐 TypeScript | 📅 2026-11-28 Hooks for fetching, caching and updating asynchronous data in React.
-* [`react-hook-form`](https://github.com/bluebill1049/react-hook-form) ⭐ 44,930 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-28 Form validation without the hassle.
-* [`react-use`](https://github.com/streamich/react-use) ⭐ 43,979 | 🐛 682 | 🌐 TypeScript | 📅 2026-06-10 Collection of essential hooks.
-* [`swr`](https://github.com/zeit/swr) ⭐ 32,495 | 🐛 268 | 🌐 TypeScript | 📅 2026-10-16 React Hooks library for remote data fetching.
+* [`react-query`](https://github.com/tannerlinsley/react-query) ⭐ 50,710 | 🐛 139 | 🌐 TypeScript | 📅 2026-11-28 Hooks for fetching, caching and updating asynchronous data in React.
+* [`react-hook-form`](https://github.com/bluebill1049/react-hook-form) ⭐ 44,928 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-28 Form validation without the hassle.
+* [`react-use`](https://github.com/streamich/react-use) ⭐ 43,978 | 🐛 682 | 🌐 TypeScript | 📅 2026-06-10 Collection of essential hooks.
+* [`swr`](https://github.com/zeit/swr) ⭐ 32,497 | 🐛 268 | 🌐 TypeScript | 📅 2026-10-16 React Hooks library for remote data fetching.
 * [`react-responsive`](https://github.com/contra/react-responsive) ⭐ 7,181 | 🐛 5 | 🌐 TypeScript | 📅 2025-03-01 React media query module.
 * [`useInView`](https://github.com/thebuilder/react-intersection-observer) ⭐ 5,539 | 🐛 5 | 🌐 TypeScript | 📅 2026-10-24 React implementation of the Intersection Observer API to tell you when an element enters or leaves the viewport.
 * [`easy-peasy`](https://github.com/ctrlplusb/easy-peasy) ⭐ 5,040 | 🐛 27 | 🌐 JavaScript | 📅 2026-06-30 Easy peasy global state for React.
-* [`use-immer`](https://github.com/mweststrate/use-immer) ⭐ 4,556 | 🐛 12 | 🌐 TypeScript | 📅 2024-12-17 A hook to use [immer](https://github.com/mweststrate/immer) ⭐ 29,006 | 🐛 49 | 🌐 JavaScript | 📅 2026-11-26 to manipulate state.
+* [`use-immer`](https://github.com/mweststrate/use-immer) ⭐ 4,556 | 🐛 12 | 🌐 TypeScript | 📅 2024-12-17 A hook to use [immer](https://github.com/mweststrate/immer) ⭐ 29,007 | 🐛 50 | 🌐 JavaScript | 📅 2026-11-28 to manipulate state.
 * [`the-platform`](https://github.com/palmerhq/the-platform) ⭐ 4,366 | 🐛 40 | 🌐 TypeScript | 📅 2022-12-09 Browser API's turned into React Hooks and Suspense-friendly React elements for common situations.
-* [`constate`](https://github.com/diegohaz/constate) ⭐ 4,004 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-28 Transform your local state into global state using `useContextState` and `useContextReducer`.
+* [`constate`](https://github.com/diegohaz/constate) ⭐ 4,004 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-29 Transform your local state into global state using `useContextState` and `useContextReducer`.
 * [`react-firebase-hooks`](https://github.com/csfrequency/react-firebase-hooks) ⭐ 3,622 | 🐛 43 | 🌐 TypeScript | 📅 2024-04-22 A collection of hooks for use with [Firebase](https://firebase.google.com).
 * [`react-hotkey-hook`](https://github.com/JohannesKlauss/react-hotkeys-hook) ⭐ 3,504 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-23 React hook for hotkeys.
-* [`use-debounce`](https://github.com/xnimorz/use-debounce) ⭐ 3,379 | 🐛 17 | 🌐 TypeScript | 📅 2026-09-11 A debounce (and throttle) hook for React.
+* [`use-debounce`](https://github.com/xnimorz/use-debounce) ⭐ 3,378 | 🐛 17 | 🌐 TypeScript | 📅 2026-09-11 A debounce (and throttle) hook for React.
 * [`@koale/useworker`](https://github.com/alewin/useWorker) ⭐ 3,108 | 🐛 30 | 🌐 JavaScript | 📅 2026-06-06 ⚙️ Running heavy task in background using web workers, without blocking the UI
 * [`use-context-selector`](https://github.com/dai-shi/use-context-selector) ⭐ 2,960 | 🐛 9 | 🌐 TypeScript | 📅 2026-10-16 React useContextSelector hook in userland.
 * [`react-tracked`](https://github.com/dai-shi/react-tracked) ⭐ 2,820 | 🐛 17 | 🌐 TypeScript | 📅 2026-05-19 Simple and fast global state with React Context. Eliminate unnecessary re-renders without hassle.
@@ -135,7 +135,7 @@
 * [`@elgorditosalsero/react-gtm-hook`](https://github.com/elgorditosalsero/react-gtm-hook) ⭐ 223 | 🐛 10 | 🌐 TypeScript | 📅 2024-07-04 React hook for handle easily the Google Tag Manager.
 * [`react-cookie`](https://github.com/reactivestack/cookies) ⭐ 214 | 🐛 6 | 🌐 TypeScript | 📅 2026-05-09 React hooks for universal cookies.
 * [`modali`](https://github.com/upmostly/modali) ⭐ 209 | 🐛 42 | 🌐 JavaScript | 📅 2022-12-09 A delightful modal dialog component for React, built from the ground up to support React Hooks.
-* [`react-hooks-svgdrawing`](https://github.com/kmkzt/react-hooks-svgdrawing) ⭐ 202 | 🐛 38 | 🌐 TypeScript | 📅 2026-02-28 A hooks to svg drawing.
+* [`react-hooks-svgdrawing`](https://github.com/kmkzt/react-hooks-svgdrawing) ⚠️ Archived A hooks to svg drawing.
 * [`server-push-hooks`](https://github.com/mfrachet/server-push-hooks) ⭐ 191 | 🐛 24 | 🌐 JavaScript | 📅 2023-11-14 🔥 React hooks for [socket.io](https://socket.io), [SEE](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events) and more to come
 * [`use-force-update`](https://github.com/CharlesStover/use-force-update) ⭐ 184 | 🐛 1 | 🌐 JavaScript | 📅 2025-11-12 React hook for forcing re-render of a functional Component.
 * [`use-reducer-async`](https://github.com/dai-shi/use-reducer-async) ⭐ 184 | 🐛 9 | 🌐 TypeScript | 📅 2026-05-19 React useReducer with async actions
@@ -201,7 +201,7 @@
 * [`use-overflow`](https://github.com/amorriscode/use-overflow) ⭐ 30 | 🐛 11 | 🌐 JavaScript | 📅 2023-04-08 A React Hook that allows you to detect X and Y overflow
 * [`use-simple-undo`](https://github.com/sandiiarov/use-simple-undo) ⭐ 30 | 🐛 34 | 🌐 TypeScript | 📅 2026-11-28 Simple implementation of undo/redo functionality.
 * [`@rehooks/document-visibility`](https://github.com/rehooks/document-visibility) ⭐ 29 | 🐛 0 | 🌐 JavaScript | 📅 2018-12-06 React hook for subscribing to document visibility.
-* [`react-hooks-visible`](https://github.com/kmkzt/react-hooks-visible) ⭐ 29 | 🐛 33 | 🌐 TypeScript | 📅 2026-02-25 A hook to element visibility. Uses the intersection observer API.
+* [`react-hooks-visible`](https://github.com/kmkzt/react-hooks-visible) ⚠️ Archived A hook to element visibility. Uses the intersection observer API.
 * [`react-use-trigger`](https://github.com/ilyalesik/react-use-trigger) ⭐ 26 | 🐛 23 | 🌐 JavaScript | 📅 2023-03-02 React hook for trigger effect from any place of code
 * [`react-recaptcha-hook`](https://github.com/hupe1980/react-recaptcha-hook) ⭐ 25 | 🐛 15 | 🌐 TypeScript | 📅 2023-02-04 React hook for google-recaptcha v3
 * [`use-countries`](https://github.com/oktaysenkan/use-countries) ⭐ 25 | 🐛 0 | 🌐 TypeScript | 📅 2020-03-14 Custom react hook to list countries and languages.
@@ -291,4 +291,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._

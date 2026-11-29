@@ -49,7 +49,7 @@
             "open_issues": 6,
             "owner": "antoinejaussoin",
             "repo": "jooks",
-            "stars": 82,
+            "stars": 81,
             "topics": [
               "hooks",
               "react",
@@ -110,7 +110,7 @@
             "open_issues": 175,
             "owner": "alibaba",
             "repo": "hooks",
-            "stars": 14988,
+            "stars": 14989,
             "topics": [
               "ahooks",
               "hooks-library",
@@ -298,11 +298,11 @@
             "id": 207645083,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T13:23:48Z",
-            "open_issues": 140,
+            "last_commit": "2026-11-28T18:49:25Z",
+            "open_issues": 139,
             "owner": "TanStack",
             "repo": "query",
-            "stars": 50689,
+            "stars": 50710,
             "topics": [
               "async",
               "cache",
@@ -340,7 +340,7 @@
             "open_issues": 6,
             "owner": "react-hook-form",
             "repo": "react-hook-form",
-            "stars": 44930,
+            "stars": 44928,
             "topics": [
               "dx",
               "form-builder",
@@ -371,7 +371,7 @@
             "open_issues": 682,
             "owner": "streamich",
             "repo": "react-use",
-            "stars": 43979,
+            "stars": 43978,
             "topics": []
           },
           "first_seen": "2026-08-28T16:57:12.781Z"
@@ -392,7 +392,7 @@
             "open_issues": 268,
             "owner": "vercel",
             "repo": "swr",
-            "stars": 32495,
+            "stars": 32497,
             "topics": [
               "cache",
               "data",
@@ -559,8 +559,8 @@
             "id": 127461319,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T09:53:21Z",
-            "open_issues": 7,
+            "last_commit": "2026-11-29T13:08:26Z",
+            "open_issues": 6,
             "owner": "diegohaz",
             "repo": "constate",
             "stars": 4004,
@@ -661,7 +661,7 @@
             "open_issues": 17,
             "owner": "xnimorz",
             "repo": "use-debounce",
-            "stars": 3379,
+            "stars": 3378,
             "topics": [
               "debounce",
               "react",
@@ -2219,13 +2219,13 @@
           "description": "A hooks to svg drawing.",
           "children": [],
           "repo_info": {
-            "archived": false,
+            "archived": true,
             "description": "A hooks to svg drawing.",
             "homepage": "https://kmkzt.github.io/react-hooks-svgdrawing/",
             "id": 188711791,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-02-28T05:58:53Z",
+            "last_commit": "2026-11-29T04:53:01Z",
             "open_issues": 38,
             "owner": "kmkzt",
             "repo": "react-hooks-svgdrawing",
@@ -3915,13 +3915,13 @@
           "description": "A hook to element visibility. Uses the intersection observer API.",
           "children": [],
           "repo_info": {
-            "archived": false,
+            "archived": true,
             "description": "React Hooks library for element visibility. Uses the intersection observer API.",
             "homepage": "https://kmkzt.github.io/react-hooks-visible/",
             "id": 188860692,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-02-25T22:39:43Z",
+            "last_commit": "2026-11-29T01:19:57Z",
             "open_issues": 33,
             "owner": "kmkzt",
             "repo": "react-hooks-visible",
@@ -5747,7 +5747,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T13:41:19.219Z",
+    "last_updated": "2026-11-29T13:49:17.780Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome React Hooks",
