@@ -54,8 +54,8 @@
 
 ## Catalogs
 
-* [ahooks](https://github.com/alibaba/hooks) ⭐ 14,989 | 🐛 175 | 🌐 TypeScript | 📅 2026-11-22 A collection of React Hooks specifically aiming at enterprise applications.
-* [@react-hookz/web](https://github.com/react-hookz/web) ⭐ 2,213 | 🐛 32 | 🌐 TypeScript | 📅 2026-11-23 - A library of general-purpose React hooks built with care and SSR compatibility in mind.
+* [ahooks](https://github.com/alibaba/hooks) ⭐ 14,988 | 🐛 175 | 🌐 TypeScript | 📅 2026-11-22 A collection of React Hooks specifically aiming at enterprise applications.
+* [@react-hookz/web](https://github.com/react-hookz/web) ⭐ 2,214 | 🐛 32 | 🌐 TypeScript | 📅 2026-11-23 - A library of general-purpose React hooks built with care and SSR compatibility in mind.
 * [react-recipes](https://github.com/craig1123/react-recipes) ⭐ 1,043 | 🐛 13 | 🌐 JavaScript | 📅 2025-05-23 👩‍🍳 Collection of essential hook recipes 🥘
 * [Sunflower(🌻)](https://github.com/ant-design/sunflower) ⭐ 489 | 🐛 30 | 🌐 TypeScript | 📅 2023-02-04 Collection of React Hooks returning components of antd.
 * [Captain hook](https://github.com/stevenpersia/captain-hook) ⭐ 360 | 🐛 0 | 🌐 JavaScript | 📅 2021-04-18 Modest list of hooks.
@@ -69,19 +69,19 @@
 
 ## Packages
 
-* [`react-query`](https://github.com/tannerlinsley/react-query) ⭐ 50,710 | 🐛 139 | 🌐 TypeScript | 📅 2026-11-28 Hooks for fetching, caching and updating asynchronous data in React.
-* [`react-hook-form`](https://github.com/bluebill1049/react-hook-form) ⭐ 44,928 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-28 Form validation without the hassle.
-* [`react-use`](https://github.com/streamich/react-use) ⭐ 43,978 | 🐛 682 | 🌐 TypeScript | 📅 2026-06-10 Collection of essential hooks.
-* [`swr`](https://github.com/zeit/swr) ⭐ 32,497 | 🐛 268 | 🌐 TypeScript | 📅 2026-10-16 React Hooks library for remote data fetching.
+* [`react-query`](https://github.com/tannerlinsley/react-query) ⭐ 50,725 | 🐛 140 | 🌐 TypeScript | 📅 2026-11-30 Hooks for fetching, caching and updating asynchronous data in React.
+* [`react-hook-form`](https://github.com/bluebill1049/react-hook-form) ⭐ 44,927 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-28 Form validation without the hassle.
+* [`react-use`](https://github.com/streamich/react-use) ⭐ 43,976 | 🐛 682 | 🌐 TypeScript | 📅 2026-06-10 Collection of essential hooks.
+* [`swr`](https://github.com/zeit/swr) ⭐ 32,499 | 🐛 268 | 🌐 TypeScript | 📅 2026-10-16 React Hooks library for remote data fetching.
 * [`react-responsive`](https://github.com/contra/react-responsive) ⭐ 7,181 | 🐛 5 | 🌐 TypeScript | 📅 2025-03-01 React media query module.
 * [`useInView`](https://github.com/thebuilder/react-intersection-observer) ⭐ 5,539 | 🐛 5 | 🌐 TypeScript | 📅 2026-10-24 React implementation of the Intersection Observer API to tell you when an element enters or leaves the viewport.
 * [`easy-peasy`](https://github.com/ctrlplusb/easy-peasy) ⭐ 5,040 | 🐛 27 | 🌐 JavaScript | 📅 2026-06-30 Easy peasy global state for React.
-* [`use-immer`](https://github.com/mweststrate/use-immer) ⭐ 4,556 | 🐛 12 | 🌐 TypeScript | 📅 2024-12-17 A hook to use [immer](https://github.com/mweststrate/immer) ⭐ 29,007 | 🐛 50 | 🌐 JavaScript | 📅 2026-11-28 to manipulate state.
-* [`the-platform`](https://github.com/palmerhq/the-platform) ⭐ 4,366 | 🐛 40 | 🌐 TypeScript | 📅 2022-12-09 Browser API's turned into React Hooks and Suspense-friendly React elements for common situations.
+* [`use-immer`](https://github.com/mweststrate/use-immer) ⭐ 4,554 | 🐛 12 | 🌐 TypeScript | 📅 2024-12-17 A hook to use [immer](https://github.com/mweststrate/immer) ⭐ 29,006 | 🐛 51 | 🌐 JavaScript | 📅 2026-11-29 to manipulate state.
+* [`the-platform`](https://github.com/palmerhq/the-platform) ⭐ 4,365 | 🐛 40 | 🌐 TypeScript | 📅 2022-12-09 Browser API's turned into React Hooks and Suspense-friendly React elements for common situations.
 * [`constate`](https://github.com/diegohaz/constate) ⭐ 4,004 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-29 Transform your local state into global state using `useContextState` and `useContextReducer`.
 * [`react-firebase-hooks`](https://github.com/csfrequency/react-firebase-hooks) ⭐ 3,622 | 🐛 43 | 🌐 TypeScript | 📅 2024-04-22 A collection of hooks for use with [Firebase](https://firebase.google.com).
-* [`react-hotkey-hook`](https://github.com/JohannesKlauss/react-hotkeys-hook) ⭐ 3,504 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-23 React hook for hotkeys.
-* [`use-debounce`](https://github.com/xnimorz/use-debounce) ⭐ 3,378 | 🐛 17 | 🌐 TypeScript | 📅 2026-09-11 A debounce (and throttle) hook for React.
+* [`react-hotkey-hook`](https://github.com/JohannesKlauss/react-hotkeys-hook) ⭐ 3,504 | 🐛 21 | 🌐 TypeScript | 📅 2026-11-30 React hook for hotkeys.
+* [`use-debounce`](https://github.com/xnimorz/use-debounce) ⭐ 3,379 | 🐛 17 | 🌐 TypeScript | 📅 2026-09-11 A debounce (and throttle) hook for React.
 * [`@koale/useworker`](https://github.com/alewin/useWorker) ⭐ 3,108 | 🐛 30 | 🌐 JavaScript | 📅 2026-06-06 ⚙️ Running heavy task in background using web workers, without blocking the UI
 * [`use-context-selector`](https://github.com/dai-shi/use-context-selector) ⭐ 2,960 | 🐛 9 | 🌐 TypeScript | 📅 2026-10-16 React useContextSelector hook in userland.
 * [`react-tracked`](https://github.com/dai-shi/react-tracked) ⭐ 2,820 | 🐛 17 | 🌐 TypeScript | 📅 2026-05-19 Simple and fast global state with React Context. Eliminate unnecessary re-renders without hassle.
@@ -127,7 +127,7 @@
 * [`react-darkreader`](https://github.com/Turkyden/react-darkreader) ⭐ 278 | 🐛 8 | 🌐 TypeScript | 📅 2023-04-13 🌓 A React Hook for adding a dark / night mode to your site inspired by darkreader.
 * [`use-lilius`](https://github.com/its-danny/use-lilius) ⭐ 275 | 🐛 3 | 🌐 TypeScript | 📅 2024-09-01 A headless calendar hook for React.
 * [`use-ssr`](https://github.com/alex-cory/use-ssr) ⭐ 263 | 🐛 8 | 🌐 TypeScript | 📅 2023-03-14 ☯️ React hook to determine if you are on the server, browser, or react native.
-* [`react-use-clipboard`](https://github.com/danoc/react-use-clipboard) ⭐ 261 | 🐛 7 | 🌐 TypeScript | 📅 2023-10-24 A hook that copies text to a user's clipboard.
+* [`react-use-clipboard`](https://github.com/danoc/react-use-clipboard) ⭐ 262 | 🐛 7 | 🌐 TypeScript | 📅 2023-10-24 A hook that copies text to a user's clipboard.
 * [`use-deep-compare`](https://github.com/sandiiarov/use-deep-compare) ⭐ 260 | 🐛 2 | 🌐 TypeScript | 📅 2026-08-11 It's react's useEffect/useMemo/useCallback hooks, except using deep comparison on the inputs.
 * [`react-speech-kit`](https://github.com/MikeyParton/react-speech-kit) ⭐ 246 | 🐛 47 | 🌐 JavaScript | 📅 2023-07-01 Hooks for browser Speech Recognition and Speech Synthesis.
 * [`react-cool-form`](https://github.com/wellyshen/react-cool-form) ⚠️ Archived 📋 React hooks for forms state and validation, less code more performant.
@@ -291,4 +291,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
