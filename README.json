@@ -110,7 +110,7 @@
             "open_issues": 175,
             "owner": "alibaba",
             "repo": "hooks",
-            "stars": 14986,
+            "stars": 14988,
             "topics": [
               "ahooks",
               "hooks-library",
@@ -137,7 +137,7 @@
             "open_issues": 32,
             "owner": "react-hookz",
             "repo": "web",
-            "stars": 2214,
+            "stars": 2215,
             "topics": [
               "browser",
               "hacktoberfest",
@@ -298,11 +298,11 @@
             "id": 207645083,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T10:52:56Z",
-            "open_issues": 139,
+            "last_commit": "2026-12-03T02:31:39Z",
+            "open_issues": 140,
             "owner": "TanStack",
             "repo": "query",
-            "stars": 50756,
+            "stars": 50792,
             "topics": [
               "async",
               "cache",
@@ -336,11 +336,11 @@
             "id": 174038031,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T10:37:40Z",
-            "open_issues": 15,
+            "last_commit": "2026-12-03T00:50:53Z",
+            "open_issues": 10,
             "owner": "react-hook-form",
             "repo": "react-hook-form",
-            "stars": 44927,
+            "stars": 44928,
             "topics": [
               "dx",
               "form-builder",
@@ -368,7 +368,7 @@
             "language": "TypeScript",
             "license": "Unlicense",
             "last_commit": "2026-06-10T18:51:23Z",
-            "open_issues": 682,
+            "open_issues": 681,
             "owner": "streamich",
             "repo": "react-use",
             "stars": 43974,
@@ -389,10 +389,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-10-16T17:57:58Z",
-            "open_issues": 268,
+            "open_issues": 271,
             "owner": "vercel",
             "repo": "swr",
-            "stars": 32495,
+            "stars": 32493,
             "topics": [
               "cache",
               "data",
@@ -427,7 +427,7 @@
             "open_issues": 5,
             "owner": "yocontra",
             "repo": "react-responsive",
-            "stars": 7181,
+            "stars": 7182,
             "topics": [
               "react"
             ]
@@ -450,7 +450,7 @@
             "open_issues": 5,
             "owner": "thebuilder",
             "repo": "react-intersection-observer",
-            "stars": 5540,
+            "stars": 5541,
             "topics": [
               "hook",
               "hooks",
@@ -515,7 +515,7 @@
             "open_issues": 12,
             "owner": "immerjs",
             "repo": "use-immer",
-            "stars": 4554,
+            "stars": 4553,
             "topics": []
           },
           "first_seen": "2026-08-28T16:57:12.781Z"
@@ -559,7 +559,7 @@
             "id": 127461319,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T11:33:08Z",
+            "last_commit": "2026-12-03T03:39:50Z",
             "open_issues": 7,
             "owner": "diegohaz",
             "repo": "constate",
@@ -631,7 +631,7 @@
             "open_issues": 24,
             "owner": "JohannesKlauss",
             "repo": "react-hotkeys-hook",
-            "stars": 3504,
+            "stars": 3505,
             "topics": [
               "hook",
               "hooks",
@@ -689,7 +689,7 @@
             "open_issues": 30,
             "owner": "alewin",
             "repo": "useWorker",
-            "stars": 3108,
+            "stars": 3109,
             "topics": [
               "background",
               "hook",
@@ -721,7 +721,7 @@
             "open_issues": 9,
             "owner": "dai-shi",
             "repo": "use-context-selector",
-            "stars": 2961,
+            "stars": 2962,
             "topics": [
               "custom-hook",
               "react",
@@ -817,7 +817,7 @@
             "open_issues": 45,
             "owner": "pbeshai",
             "repo": "use-query-params",
-            "stars": 2235,
+            "stars": 2236,
             "topics": [
               "hooks",
               "query",
@@ -951,7 +951,7 @@
             "open_issues": 8,
             "owner": "kentcdodds",
             "repo": "use-deep-compare-effect",
-            "stars": 1913,
+            "stars": 1914,
             "topics": []
           },
           "first_seen": "2026-08-28T16:57:12.781Z"
@@ -996,8 +996,8 @@
             "id": 189497575,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2025-03-20T22:46:54Z",
-            "open_issues": 32,
+            "last_commit": "2026-12-03T02:25:16Z",
+            "open_issues": 2,
             "owner": "avkonst",
             "repo": "hookstate",
             "stars": 1648,
@@ -1887,8 +1887,8 @@
             "id": 168661910,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T22:40:34Z",
-            "open_issues": 18,
+            "last_commit": "2026-12-03T00:48:03Z",
+            "open_issues": 9,
             "owner": "danieldelcore",
             "repo": "trousers",
             "stars": 299,
@@ -2178,7 +2178,7 @@
             "open_issues": 6,
             "owner": "ItsBenCodes",
             "repo": "cookies",
-            "stars": 214,
+            "stars": 215,
             "topics": []
           },
           "first_seen": "2026-08-28T16:57:12.781Z"
@@ -2394,8 +2394,8 @@
             "id": 156375263,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T19:13:46Z",
-            "open_issues": 8,
+            "last_commit": "2026-12-01T23:16:11Z",
+            "open_issues": 7,
             "owner": "mauricedb",
             "repo": "use-abortable-fetch",
             "stars": 161,
@@ -3874,7 +3874,7 @@
             "id": 156754728,
             "language": "TypeScript",
             "license": null,
-            "last_commit": "2026-11-30T19:45:11Z",
+            "last_commit": "2026-12-02T19:18:19Z",
             "open_issues": 34,
             "owner": "sandiiarov",
             "repo": "use-simple-undo",
@@ -5747,7 +5747,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T23:14:17.290Z",
+    "last_updated": "2026-12-03T04:22:27.107Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome React Hooks",
@@ -5759,7 +5759,7 @@
       "open_issues": 13,
       "owner": "rehooks",
       "repo": "awesome-react-hooks",
-      "stars": 10283,
+      "stars": 10284,
       "topics": [
         "awesome",
         "awesome-list",
